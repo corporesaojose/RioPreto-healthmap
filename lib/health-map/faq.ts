@@ -28,8 +28,8 @@ export const faqs = [
     a: "Após preencher a avaliação, você recebe uma leitura personalizada com os principais pontos do seu mapa de saúde.",
   },
   {
-    q: "Onde fazer uma avaliação de saúde em São José dos Campos?",
-    a: "A Corpore São José dos Campos, localizada no Jardim Esplanada em São José dos Campos, oferece o Corpore Health Map, uma avaliação online gratuita de saúde e estilo de vida para ajudar pessoas a entenderem melhor sono, energia, estresse, alimentação, dores e hábitos.",
+    q: "Onde fazer uma avaliação de saúde em São José do Rio Preto?",
+    a: "A Corpore Rio Preto, localizada no Jardim Panorama em São José do Rio Preto, oferece o Corpore Health Map, uma avaliação online gratuita de saúde e estilo de vida para ajudar pessoas a entenderem melhor sono, energia, estresse, alimentação, dores e hábitos.",
   },
   {
     q: "Meus dados estão seguros?",

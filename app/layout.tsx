@@ -4,7 +4,7 @@ import { Inter, Sora } from "next/font/google";
 import "./globals.css";
 import { faqs } from "@/lib/health-map/faq";
 
-const META_PIXEL_ID = "1841018156120390";
+const META_PIXEL_ID = "448023287196105";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   title: "Avaliação de Saúde Online Gratuita | Corpore Health Map",
   description:
     "Descubra como estão seu sono, energia, estresse, alimentação e hábitos com uma avaliação de saúde online gratuita da Corpore.",
-  metadataBase: new URL("https://healthmap.corporetraininggym.com.br"),
+  metadataBase: new URL("https://corporeriopreto.com.br"),
   alternates: {
-    canonical: "https://healthmap.corporetraininggym.com.br",
+    canonical: "https://corporeriopreto.com.br",
   },
   robots: {
     index: true,
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
     title: "Avaliação de Saúde Online Gratuita | Corpore Health Map",
     description:
       "Entenda melhor sono, energia, estresse, alimentação, dores e hábitos com o Corpore Health Map.",
-    url: "https://healthmap.corporetraininggym.com.br",
-    siteName: "Corpore São José dos Campos",
+    url: "https://corporeriopreto.com.br",
+    siteName: "Corpore Rio Preto",
     locale: "pt_BR",
     type: "website",
     images: [
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     "sono ruim",
     "Medicina do Estilo de Vida",
     "saúde preventiva",
-    "São José dos Campos",
+    "São José do Rio Preto",
     "Corpore Health Map",
   ],
 };
@@ -115,16 +115,16 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "Corpore São José dos Campos",
+              name: "Corpore Rio Preto",
               alternateName: "Corpore Health Map",
-              url: "https://healthmap.corporetraininggym.com.br",
-              logo: "https://healthmap.corporetraininggym.com.br/logo-preto.webp",
+              url: "https://corporeriopreto.com.br",
+              logo: "https://corporeriopreto.com.br/logo-preto.webp",
               description:
                 "Academia especializada em Medicina do Estilo de Vida, oferecendo o Corpore Health Map: uma avaliação online gratuita de saúde e estilo de vida.",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Av. Barão do Rio Branco, 540",
-                addressLocality: "São José dos Campos",
+                streetAddress: "Av. Pres. Juscelino K. de Oliveira, 3581 - Jardim Panorama",
+                addressLocality: "São José do Rio Preto",
                 addressRegion: "SP",
                 addressCountry: "BR",
               },
@@ -141,18 +141,18 @@ export default function RootLayout({
               serviceType: "Avaliação online de saúde e estilo de vida",
               provider: {
                 "@type": "LocalBusiness",
-                name: "Corpore São José dos Campos",
+                name: "Corpore Rio Preto",
                 address: {
                   "@type": "PostalAddress",
-                  streetAddress: "Av. Barão do Rio Branco, 540",
-                  addressLocality: "São José dos Campos",
+                  streetAddress: "Av. Pres. Juscelino K. de Oliveira, 3581 - Jardim Panorama",
+                  addressLocality: "São José do Rio Preto",
                   addressRegion: "SP",
                   addressCountry: "BR",
                 },
               },
               areaServed: {
                 "@type": "City",
-                name: "São José dos Campos",
+                name: "São José do Rio Preto",
               },
               description:
                 "Avaliação online gratuita que ajuda a identificar pontos de atenção relacionados a sono, energia, estresse, alimentação, dores, hábitos e estilo de vida.",

@@ -45,7 +45,7 @@ export default function CtaFinalSection() {
           </p>
 
           <a
-            href="https://healthmap.corporetraininggym.com.br/health-map/"
+            href="https://corporeriopreto.com.br/health-map/"
             className="btn-primary animate-pulse-lime text-base py-4 px-8"
             aria-label="Fazer minha avaliação de saúde gratuitamente"
           >

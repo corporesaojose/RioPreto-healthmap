@@ -23,6 +23,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://healthmap.corporetraininggym.com.br/sitemap.xml",
+    sitemap: "https://corporeriopreto.com.br/sitemap.xml",
   };
 }

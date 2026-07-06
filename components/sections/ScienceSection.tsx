@@ -69,7 +69,7 @@ export default function ScienceSection() {
         </div>
 
         <div className="reveal text-center">
-          <a href="https://healthmap.corporetraininggym.com.br/health-map/" className="btn-primary" style={{ background: "#D7E94A", color: "#0D2B2B" }}>
+          <a href="https://corporeriopreto.com.br/health-map/" className="btn-primary" style={{ background: "#D7E94A", color: "#0D2B2B" }}>
             Fazer meu Health Map gratuitamente
           </a>
           <p className="text-white/40 text-xs mt-3">100% online &nbsp;•&nbsp; Gratuito &nbsp;•&nbsp; Resultado personalizado</p>

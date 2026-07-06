@@ -2,11 +2,11 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "corpore-health-map",
+      "name": "riopreto-healthmap",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["next", "dev", "--port", "3000", "--hostname", "localhost"],
-      "cwd": "C:\\Users\\User\\Desktop\\Claude-Code\\HealthMap\\corpore-health-map",
-      "port": 3000
+      "runtimeArgs": ["next", "dev", "--port", "3001", "--hostname", "localhost"],
+      "cwd": "C:\\Users\\User\\Desktop\\Claude-Code\\RioPreto-healthmap",
+      "port": 3001
     }
   ]
 }

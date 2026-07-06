@@ -41,7 +41,7 @@ export default function AboutSection() {
           </p>
 
           <p className="text-white/55 text-sm leading-relaxed max-w-2xl">
-            Criado pela Corpore São José dos Campos, no Jardim Esplanada, em São José dos Campos, o
+            Criado pela Corpore Rio Preto, no Jardim Panorama, em São José do Rio Preto, o
             Corpore Health Map ajuda pessoas que buscam mais energia, saúde e qualidade de vida
             a entenderem melhor seus hábitos e sinais do corpo.
           </p>
@@ -60,7 +60,7 @@ export default function AboutSection() {
           </div>
 
           <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
-            <a href="https://healthmap.corporetraininggym.com.br/health-map/" className="btn-primary" style={{ background: "#D7E94A", color: "#0D2B2B" }}>
+            <a href="https://corporeriopreto.com.br/health-map/" className="btn-primary" style={{ background: "#D7E94A", color: "#0D2B2B" }}>
               Fazer meu Health Map gratuitamente
             </a>
             <p className="text-white/40 text-xs">100% online &nbsp;•&nbsp; Gratuito &nbsp;•&nbsp; Seguro e sigiloso</p>
