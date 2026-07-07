@@ -10,8 +10,8 @@ export default function Footer() {
             <strong className="text-white/70 font-semibold block">Corpore Rio Preto</strong>
             Av. Pres. Juscelino K. de Oliveira, 3581 — Jardim Panorama<br />
             São José do Rio Preto — SP<br />
-            <a href="mailto:corpore.saojose@gmail.com" className="hover:text-lime transition-colors" style={{ color: "rgba(215,233,74,0.6)" }}>
-              corpore.saojose@gmail.com
+            <a href="mailto:atendimento@mundocorpore.com.br" className="hover:text-lime transition-colors" style={{ color: "rgba(215,233,74,0.6)" }}>
+              atendimento@mundocorpore.com.br
             </a>
           </address>
         </div>
