@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://healthmap.corporeriopreto.com.br/",
+      url: "https://healthmap.academiacorporeriopreto.com.br/",
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,

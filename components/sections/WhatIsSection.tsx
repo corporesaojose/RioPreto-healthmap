@@ -78,7 +78,7 @@ export default function WhatIsSection() {
             personalizada e baseada em ciência e comportamento humano.
           </p>
           <a
-            href="https://healthmap.corporeriopreto.com.br/health-map/"
+            href="https://healthmap.academiacorporeriopreto.com.br/health-map/"
             className="btn-primary flex-shrink-0"
           >
             Quero entender minha saúde agora
