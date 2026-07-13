@@ -81,7 +81,7 @@ export default function HeroSection() {
 
             <div className="reveal flex flex-col gap-3">
               <a
-                href="https://corporeriopreto.com.br/health-map/"
+                href="https://healthmap.corporeriopreto.com.br/health-map/"
                 className="self-start font-sora font-bold rounded-full text-base transition-all duration-200 hover:-translate-y-1 text-center"
                 style={{
                   background: "#D7E94A",

@@ -23,6 +23,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://corporeriopreto.com.br/sitemap.xml",
+    sitemap: "https://healthmap.corporeriopreto.com.br/sitemap.xml",
   };
 }

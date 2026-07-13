@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   title: "Avaliação de Saúde Online Gratuita | Corpore Health Map",
   description:
     "Descubra como estão seu sono, energia, estresse, alimentação e hábitos com uma avaliação de saúde online gratuita da Corpore.",
-  metadataBase: new URL("https://corporeriopreto.com.br"),
+  metadataBase: new URL("https://healthmap.corporeriopreto.com.br"),
   alternates: {
-    canonical: "https://corporeriopreto.com.br",
+    canonical: "https://healthmap.corporeriopreto.com.br",
   },
   robots: {
     index: true,
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "Avaliação de Saúde Online Gratuita | Corpore Health Map",
     description:
       "Entenda melhor sono, energia, estresse, alimentação, dores e hábitos com o Corpore Health Map.",
-    url: "https://corporeriopreto.com.br",
+    url: "https://healthmap.corporeriopreto.com.br",
     siteName: "Corpore Rio Preto",
     locale: "pt_BR",
     type: "website",
@@ -117,8 +117,8 @@ export default function RootLayout({
               "@type": "Organization",
               name: "Corpore Rio Preto",
               alternateName: "Corpore Health Map",
-              url: "https://corporeriopreto.com.br",
-              logo: "https://corporeriopreto.com.br/logo-preto.webp",
+              url: "https://healthmap.corporeriopreto.com.br",
+              logo: "https://healthmap.corporeriopreto.com.br/logo-preto.webp",
               description:
                 "Academia especializada em Medicina do Estilo de Vida, oferecendo o Corpore Health Map: uma avaliação online gratuita de saúde e estilo de vida.",
               address: {

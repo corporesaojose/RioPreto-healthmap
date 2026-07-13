@@ -68,7 +68,7 @@ export default function ProfilesSection() {
           <p className="text-petroleum/60 text-sm mb-4">
             Talvez você se identifique com algum desses perfis.
           </p>
-          <a href="https://corporeriopreto.com.br/health-map/" className="btn-primary">
+          <a href="https://healthmap.corporeriopreto.com.br/health-map/" className="btn-primary">
             Fazer meu Health Map gratuitamente
           </a>
         </div>
