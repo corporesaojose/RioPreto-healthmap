@@ -9,6 +9,7 @@ import { calculateResult } from '@/lib/health-map/scoring'
 import { saveAssessment } from '@/lib/db/saveAssessment'
 import { trackLead, trackStartQuiz } from '@/lib/meta-pixel'
 import { sendEventToMetaCapi } from '@/lib/meta-capi-webhook'
+import { sendLeadToSheet } from '@/lib/health-map-lead-sheet'
 
 import WelcomeScreen from '@/components/health-map/WelcomeScreen'
 import PersonalDataScreen from '@/components/health-map/PersonalDataScreen'
@@ -113,6 +114,7 @@ export default function HealthMapPage() {
         const eventId = crypto.randomUUID()
         trackLead(eventId)
         sendEventToMetaCapi({ eventName: 'Lead', eventId, registration: formState.registration })
+        sendLeadToSheet(formState.registration, result)
       }
     }
     goToStep({ type: 'result' })
