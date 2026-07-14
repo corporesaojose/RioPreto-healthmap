@@ -409,7 +409,7 @@ export default function ResultScreen({ result, firstName }: ResultScreenProps) {
             📤 Compartilhar meu resultado
           </button>
           <a
-            href="/"
+            href="https://www.academiacorporeriopreto.com.br/"
             className="w-full text-center font-inter text-sm py-3 rounded-full transition-all duration-200 hover:opacity-80"
             style={{
               color: 'rgba(255,255,255,0.5)',
